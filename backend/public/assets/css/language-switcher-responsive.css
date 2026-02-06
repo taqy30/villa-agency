@@ -1,0 +1,657 @@
+/* ============================================
+   Language Switcher Responsive CSS
+   ============================================ */
+
+/* Ensure language-switcher matches navbar li structure EXACTLY */
+.header-area .main-nav .nav li.language-switcher {
+  padding-left: 10px;
+  padding-right: 10px;
+  height: 100px;
+  line-height: 100px;
+  margin-top: 0;
+  display: block;
+  position: relative;
+}
+
+.background-header .main-nav .nav li.language-switcher,
+.header-area.header-sticky .main-nav .nav li.language-switcher {
+  height: 80px;
+  line-height: 80px;
+}
+
+/* Base Styles - Desktop - Match navbar link structure */
+.language-switcher {
+  margin: 0;
+  padding: 0;
+  height: 100px;
+  line-height: 100px;
+  display: block;
+  position: relative;
+  text-align: center;
+}
+
+.language-switcher-wrapper {
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  margin: 0;
+  padding: 0;
+  width: auto;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.language-switcher a {
+  padding: 0 10px;
+  text-decoration: none;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  font-weight: 400;
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  margin: 0;
+  vertical-align: middle;
+}
+
+.language-switcher span {
+  display: inline-block;
+  line-height: 40px;
+  height: 40px;
+  vertical-align: middle;
+  margin: 0 5px;
+}
+
+.language-switcher a.active {
+  color: #f97316 !important;
+  font-weight: 600;
+}
+
+.language-switcher a:not(.active) {
+  color: #666;
+  font-weight: 400;
+}
+
+.language-switcher a:hover {
+  color: #f97316;
+  background-color: rgba(249, 115, 22, 0.1);
+}
+
+.language-switcher span {
+  color: #999;
+  font-size: 14px;
+}
+
+/* Background Header (Sticky) */
+.background-header .main-nav .nav .language-switcher,
+.header-area.header-sticky .main-nav .nav .language-switcher {
+  display: block;
+  line-height: 80px;
+  height: 80px;
+}
+
+.background-header .main-nav .nav .language-switcher-wrapper,
+.header-area.header-sticky .main-nav .nav .language-switcher-wrapper {
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  margin: 0;
+  width: auto;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.background-header .main-nav .nav .language-switcher,
+.header-area.header-sticky .main-nav .nav .language-switcher {
+  text-align: center;
+}
+
+/* Ensure alignment with navbar items - Match exact structure */
+.header-area .main-nav .nav .language-switcher {
+  display: block;
+  height: 100px;
+  line-height: 100px;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  text-align: center;
+}
+
+.header-area .main-nav .nav .language-switcher-wrapper {
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  margin: 0;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* Match the exact structure of navbar items - link centered in 100px container */
+.header-area .main-nav .nav .language-switcher a {
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  vertical-align: middle;
+  margin: 0;
+}
+
+.header-area .main-nav .nav .language-switcher span {
+  display: inline-block;
+  height: 40px;
+  line-height: 40px;
+  vertical-align: middle;
+  margin: 0;
+}
+
+/* ============================================
+   Responsive Breakpoints
+   ============================================ */
+
+/* Extra Small Devices (≤360px) */
+@media (max-width: 360px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    height: 50px;
+    line-height: 50px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    visibility: visible !important;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 8px 12px;
+    font-size: 13px;
+    min-width: 45px;
+    text-align: center;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    visibility: visible !important;
+  }
+
+  .language-switcher span {
+    font-size: 12px;
+    margin: 0 2px;
+    display: inline-flex !important;
+    align-items: center;
+    visibility: visible !important;
+  }
+
+  .header-area .main-nav .nav .language-switcher {
+    margin-top: 0;
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+
+  /* Override display:none for language-switcher as last-child */
+  .header-area .main-nav .nav li.language-switcher:last-child {
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+}
+
+/* Small Mobile Devices (361px - 480px) */
+@media (min-width: 361px) and (max-width: 480px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    height: 50px;
+    line-height: 50px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+    visibility: visible !important;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 8px 15px;
+    font-size: 14px;
+    min-width: 50px;
+    text-align: center;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    visibility: visible !important;
+  }
+
+  .language-switcher span {
+    font-size: 13px;
+    margin: 0 3px;
+    display: inline-flex !important;
+    align-items: center;
+    visibility: visible !important;
+  }
+
+  .header-area .main-nav .nav .language-switcher {
+    margin-top: 0;
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+
+  /* Override display:none for language-switcher as last-child */
+  .header-area .main-nav .nav li.language-switcher:last-child {
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+}
+
+/* Extra Small Devices - Portrait Phones (481px - 575.98px) */
+@media (min-width: 481px) and (max-width: 575.98px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    height: 50px;
+    line-height: 50px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 8px 18px;
+    font-size: 14px;
+    min-width: 55px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .language-switcher span {
+    font-size: 14px;
+    margin: 0 4px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .header-area .main-nav .nav .language-switcher {
+    margin-top: 0;
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+
+  /* Override display:none for language-switcher as last-child */
+  .header-area .main-nav .nav li.language-switcher:last-child {
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+}
+
+/* Small Devices - Landscape Phones (576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    padding: 0;
+    width: 100%;
+    justify-content: center;
+    height: 50px;
+    line-height: 50px;
+    border-top: 1px solid #ddd;
+    background-color: #fff;
+    display: flex !important;
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 8px 20px;
+    font-size: 14px;
+    min-width: 60px;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .language-switcher span {
+    font-size: 14px;
+    margin: 0 5px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .header-area .main-nav .nav .language-switcher {
+    margin-top: 0;
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+
+  /* Override display:none for language-switcher as last-child */
+  .header-area .main-nav .nav li.language-switcher:last-child {
+    display: flex !important;
+    flex-direction: row;
+    visibility: visible !important;
+  }
+}
+
+/* Medium Devices - Tablets (768px - 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    height: 100px;
+    line-height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 0 10px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .language-switcher span {
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .background-header .main-nav .nav .language-switcher {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    line-height: 80px;
+    height: 80px;
+  }
+}
+
+/* Large Devices - Desktops (992px - 1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    height: 100px;
+    line-height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 0 10px;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .language-switcher span {
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .background-header .main-nav .nav .language-switcher {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    line-height: 80px;
+    height: 80px;
+  }
+}
+
+/* Extra Large Devices - Large Desktops (1200px - 1399.98px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    height: 100px;
+    line-height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 0 10px;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .language-switcher span {
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .background-header .main-nav .nav .language-switcher {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    line-height: 80px;
+    height: 80px;
+  }
+}
+
+/* Extra Extra Large Devices - Ultra Wide (≥1400px) */
+@media (min-width: 1400px) {
+  .language-switcher {
+    margin-left: 0;
+    margin-top: 0;
+    height: 100px;
+    line-height: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+  }
+
+  .language-switcher a {
+    padding: 0 10px;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .language-switcher span {
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    line-height: 40px;
+  }
+
+  .background-header .main-nav .nav .language-switcher {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    line-height: 80px;
+    height: 80px;
+  }
+}
+
+/* Mobile Menu Active State */
+@media (max-width: 767px) {
+  /* Override the display:none for last-child when it's language-switcher */
+  .header-area .main-nav .nav .language-switcher {
+    width: 100%;
+    background: #fff;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    padding-top: 0 !important;
+    border-top: 1px solid #eee;
+    margin-top: 0;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    visibility: visible !important;
+    height: 50px;
+    line-height: 50px;
+  }
+
+  .header-area .main-nav .nav .language-switcher-wrapper {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 50px;
+    gap: 0;
+  }
+
+  .header-area .main-nav .nav li.language-switcher:last-child {
+    display: flex !important;
+    flex-direction: row !important;
+    visibility: visible !important;
+  }
+
+  .header-area .main-nav .nav .language-switcher a {
+    width: auto;
+    display: inline-flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    line-height: 30px;
+    height: auto;
+    visibility: visible !important;
+  }
+
+  .header-area .main-nav .nav .language-switcher span {
+    display: inline-flex !important;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    visibility: visible !important;
+  }
+}
+

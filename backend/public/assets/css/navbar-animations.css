@@ -1,0 +1,279 @@
+/* ============================================
+   Navbar Items Animations
+   ============================================ */
+
+/* Base Navbar Link Styles with Animations */
+.header-area .main-nav .nav li a {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+    overflow: hidden;
+}
+
+/* Underline Animation */
+.header-area .main-nav .nav li a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff8c42 0%, #f97316 100%);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Hover Effect - Underline */
+.header-area .main-nav .nav li a:hover::before {
+    width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Active State - Full Underline */
+.header-area .main-nav .nav li a.active::before {
+    width: 100%;
+    left: 0;
+    transform: translateX(0);
+    background: linear-gradient(90deg, #ff8c42 0%, #f97316 100%);
+    box-shadow: 0 2px 8px rgba(255, 140, 66, 0.4);
+}
+
+/* Hover Effect - Text Color & Transform */
+.header-area .main-nav .nav li a:hover {
+    color: #ff8c42 !important;
+    transform: translateY(-2px);
+    text-shadow: 0 2px 4px rgba(255, 140, 66, 0.2);
+}
+
+/* Active State Animation */
+.header-area .main-nav .nav li a.active {
+    color: #ff8c42 !important;
+    font-weight: 600;
+    animation: activePulse 2s ease-in-out infinite;
+}
+
+@keyframes activePulse {
+    0%, 100% {
+        text-shadow: 0 0 0 rgba(255, 140, 66, 0);
+    }
+    50% {
+        text-shadow: 0 0 8px rgba(255, 140, 66, 0.3);
+    }
+}
+
+/* Background Glow Effect on Hover */
+.header-area .main-nav .nav li a::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(255, 140, 66, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: -1;
+}
+
+.header-area .main-nav .nav li a:hover::after {
+    width: 150px;
+    height: 150px;
+}
+
+/* Mobile Menu Animations */
+@media (max-width: 767px) {
+    .header-area .main-nav .nav li {
+        opacity: 0;
+        transform: translateX(-20px);
+        animation: slideInFromLeft 0.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(1) {
+        animation-delay: 0.1s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(2) {
+        animation-delay: 0.15s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(3) {
+        animation-delay: 0.2s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(4) {
+        animation-delay: 0.25s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(5) {
+        animation-delay: 0.3s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(6) {
+        animation-delay: 0.35s;
+    }
+    
+    .header-area .main-nav .nav li:nth-child(7) {
+        animation-delay: 0.4s;
+    }
+    
+    @keyframes slideInFromLeft {
+        0% {
+            opacity: 0;
+            transform: translateX(-20px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    
+    /* Mobile Hover Effect */
+    .header-area .main-nav .nav li a:hover {
+        transform: translateX(5px);
+        background-color: rgba(255, 140, 66, 0.05);
+        padding-left: 25px;
+    }
+    
+    .header-area .main-nav .nav li a::before {
+        display: none;
+    }
+    
+    .header-area .main-nav .nav li a::after {
+        display: none;
+    }
+    
+    /* Active State for Mobile */
+    .header-area .main-nav .nav li a.active {
+        background-color: rgba(255, 140, 66, 0.1);
+        border-left: 3px solid #ff8c42;
+        padding-left: 17px;
+    }
+}
+
+/* Sticky Header Animations */
+.background-header .main-nav .nav li a,
+.header-area.header-sticky .main-nav .nav li a {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Ripple Effect on Click */
+.header-area .main-nav .nav li a {
+    position: relative;
+    overflow: hidden;
+}
+
+.header-area .main-nav .nav li a:active {
+    transform: translateY(0) scale(0.98);
+}
+
+/* Smooth Color Transition */
+.header-area .main-nav .nav li a {
+    transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                text-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Language Switcher Animations */
+.language-switcher a {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+}
+
+.language-switcher a::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff8c42 0%, #f97316 100%);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.language-switcher a:hover::before {
+    width: 100%;
+    left: 0;
+    transform: translateX(0);
+}
+
+.language-switcher a.active::before {
+    width: 100%;
+    left: 0;
+    transform: translateX(0);
+    box-shadow: 0 2px 8px rgba(255, 140, 66, 0.4);
+}
+
+.language-switcher a:hover {
+    transform: translateY(-2px);
+    color: #ff8c42 !important;
+}
+
+.language-switcher a.active {
+    animation: activePulse 2s ease-in-out infinite;
+}
+
+/* Login Button Animations */
+.auth-login-link {
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0);
+    overflow: hidden;
+}
+
+.auth-login-link::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff8c42 0%, #f97316 100%);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.auth-login-link:hover::before {
+    width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.auth-login-link:hover {
+    color: #ff8c42 !important;
+    transform: translateY(-2px);
+    text-shadow: 0 2px 4px rgba(255, 140, 66, 0.2);
+}
+
+/* Navbar Container Animation */
+.header-area .main-nav .nav {
+    animation: fadeInDown 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Smooth Navbar Load */
+.header-area .main-nav .nav li {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Prevent Animation on Page Load (Optional - can be removed if you want animations on load) */
+.header-area .main-nav .nav.loaded li {
+    animation: none;
+}
+
